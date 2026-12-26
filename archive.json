@@ -1,0 +1,66 @@
+{
+  "updated_at": "2026-12-26T22:18:22Z",
+  "published": [
+    {
+      "case_number": 2,
+      "slug": "pixar-toy-story-2-rm-rf",
+      "category": "IT-PANNE",
+      "year": "1998",
+      "title": "Wie ein Befehl fast den ganzen Film Toy Story 2 löschte",
+      "permalink": "https://www.instagram.com/reel/DharRkchFms/"
+    },
+    {
+      "case_number": 1,
+      "slug": "bangladesh-bank-tippfehler",
+      "category": "CYBERCRIME",
+      "year": "2016",
+      "title": "Wie ein Tippfehler einen 1 Milliarde $ Bankraub stoppte",
+      "permalink": "https://www.instagram.com/reel/DhaUNqyAuEv/"
+    }
+  ],
+  "next_teaser": {
+    "case_number": 3,
+    "slug": "knight-capital-440-millionen-bug",
+    "category": "MILLIONEN-BUG",
+    "year": "2012",
+    "title": "1 vergessener Server kostete 440 Millionen $ in 45 Min."
+  },
+  "candidates": [
+    {
+      "slug": "playstation-3-schulmathe-hack",
+      "title": "Wie Schulmathe die unknackbare PlayStation 3 brach",
+      "submit_title": "Wie Schulmathe die unknackbare PlayStation 3 brach (2010)",
+      "category": "HACK",
+      "year": "2010",
+      "desc": "Die PlayStation 3 galt jahrelang als unknackbar — bis eine einfache Gleichung aus der Mittelstufe alles auflöste.",
+      "why": "Schulmathe knackte die PS3"
+    },
+    {
+      "slug": "nasa-mars-climate-orbiter-einheiten",
+      "title": "125 Millionen $ Marssonde scheitert an Zoll & Metern",
+      "submit_title": "125 Millionen $ Marssonde scheitert an Zoll & Metern (1999)",
+      "category": "MILLIONEN-BUG",
+      "year": "1999",
+      "desc": "1999 verlor die NASA eine 125-Millionen-Dollar-Raumsonde am Mars — wegen eines Umrechnungsfehlers wie in der Schule.",
+      "why": "125 Mio. $ verloren durch Einheiten"
+    },
+    {
+      "slug": "kennzeichen-null-strafzettel",
+      "title": "Warum das Kennzeichen „NULL“ 12.000 $ Strafzettel brachte",
+      "submit_title": "Warum das Kennzeichen „NULL“ 12.000 $ Strafzettel brachte (2019)",
+      "category": "KURIOS",
+      "year": "2019",
+      "desc": "Ein Sicherheitsforscher ließ sich das Wunschkennzeichen NULL prägen — und bekam plötzlich über 12.000 Dollar fremde Strafz…",
+      "why": "Kennzeichen NULL = 12.000 $ Strafe"
+    },
+    {
+      "slug": "stuxnet-cyberwaffe-2010",
+      "title": "Stuxnet · Die erste Cyberwaffe",
+      "submit_title": "Stuxnet Cyberwaffe (2010)",
+      "category": "CYBERCRIME",
+      "year": "2010",
+      "desc": "Wie ein geheimer USB-Wurm über 1.000 Industrie-Zentrifugen physisch zerstörte.",
+      "why": "Die erste digitale Waffe, die reale Maschinen physisch zerstörte."
+    }
+  ]
+}
