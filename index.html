@@ -16,7 +16,6 @@
       --muted: #94a3b8;
       --heading: #f8fafc;
       --cyan: #38bdf8;
-      --cyan-glow: rgba(56, 189, 248, 0.22);
       --emerald: #10b981;
       --crimson: #f43f5e;
       --amber: #f59e0b;
@@ -41,12 +40,8 @@
       padding: 24px 16px 56px;
     }
 
-    .wrap {
-      max-width: 720px;
-      margin: 0 auto;
-    }
+    .wrap { max-width: 720px; margin: 0 auto; }
 
-    /* Header / Hero */
     .hero {
       background: var(--card);
       border: 1px solid var(--border);
@@ -61,10 +56,7 @@
     .hero::before {
       content: "";
       position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 3px;
+      top: 0; left: 0; right: 0; height: 3px;
       background: linear-gradient(90deg, transparent, var(--cyan), var(--emerald), transparent);
     }
 
@@ -106,9 +98,7 @@
     }
 
     .dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
+      width: 7px; height: 7px; border-radius: 50%;
       background: var(--emerald);
       box-shadow: 0 0 10px var(--emerald);
     }
@@ -121,17 +111,9 @@
       margin-bottom: 10px;
     }
 
-    h1 span {
-      color: var(--cyan);
-    }
+    h1 span { color: var(--cyan); }
+    .lead { color: var(--muted); font-size: 0.96rem; max-width: 58ch; }
 
-    .lead {
-      color: var(--muted);
-      font-size: 0.96rem;
-      max-width: 58ch;
-    }
-
-    /* Section cards */
     .panel {
       background: var(--card);
       border: 1px solid var(--border-soft);
@@ -168,13 +150,8 @@
       border-radius: 6px;
     }
 
-    .hint {
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin-bottom: 14px;
-    }
+    .hint { font-size: 0.85rem; color: var(--muted); margin-bottom: 14px; }
 
-    /* Candidate grid */
     .candidates {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -192,7 +169,6 @@
       color: var(--text);
       cursor: pointer;
       transition: transform 0.15s ease, border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
-      position: relative;
       font-family: inherit;
     }
 
@@ -220,31 +196,16 @@
       text-transform: uppercase;
     }
 
-    .cat-tag {
-      padding: 2px 7px;
-      border-radius: 5px;
-      font-weight: 700;
-    }
+    .cat-tag { padding: 2px 7px; border-radius: 5px; font-weight: 700; }
     .cat-hack { color: #7dd3fc; background: rgba(56, 189, 248, 0.14); }
     .cat-crime { color: #fda4af; background: rgba(244, 63, 94, 0.15); }
     .cat-bug { color: #fcd34d; background: rgba(245, 158, 11, 0.15); }
     .cat-kurios { color: #6ee7b7; background: rgba(16, 185, 129, 0.15); }
+    .cat-panne { color: #c4b5fd; background: rgba(139, 92, 246, 0.16); }
 
     .year-tag { color: var(--muted); }
-
-    .case-title {
-      font-size: 0.97rem;
-      font-weight: 700;
-      color: var(--heading);
-      margin-bottom: 4px;
-      line-height: 1.3;
-    }
-
-    .case-desc {
-      font-size: 0.83rem;
-      color: var(--muted);
-      line-height: 1.45;
-    }
+    .case-title { font-size: 0.96rem; font-weight: 700; color: var(--heading); margin-bottom: 4px; line-height: 1.3; }
+    .case-desc { font-size: 0.83rem; color: var(--muted); line-height: 1.45; }
 
     .check-pill {
       display: none;
@@ -255,22 +216,10 @@
       font-weight: 700;
     }
 
-    .case-btn.active .check-pill {
-      display: inline-block;
-    }
+    .case-btn.active .check-pill { display: inline-block; }
 
-    /* Form controls */
-    .field {
-      margin-bottom: 13px;
-    }
-
-    label {
-      display: block;
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--heading);
-      margin-bottom: 6px;
-    }
+    .field { margin-bottom: 13px; }
+    label { display: block; font-size: 0.84rem; font-weight: 600; color: var(--heading); margin-bottom: 6px; }
 
     input[type="text"],
     textarea {
@@ -292,17 +241,9 @@
       box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.14);
     }
 
-    textarea {
-      min-height: 70px;
-      resize: vertical;
-    }
+    textarea { min-height: 68px; resize: vertical; }
 
-    .pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin-bottom: 14px;
-    }
+    .pills { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
 
     .pill-btn {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -324,7 +265,6 @@
       background: rgba(56, 189, 248, 0.12);
     }
 
-    /* Terminal Preview */
     .term-preview {
       background: #03060d;
       border: 1px solid rgba(56, 189, 248, 0.28);
@@ -348,12 +288,7 @@
       margin-bottom: 5px;
     }
 
-    /* Action Buttons */
-    .actions {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 10px;
-    }
+    .actions { display: grid; grid-template-columns: 1fr; gap: 10px; }
 
     .btn-primary {
       display: flex;
@@ -370,15 +305,11 @@
       font-size: 0.95rem;
       font-weight: 800;
       cursor: pointer;
-      text-decoration: none;
       box-shadow: 0 10px 26px rgba(56, 189, 248, 0.25);
       transition: transform 0.15s ease, filter 0.15s ease;
     }
 
-    .btn-primary:hover {
-      filter: brightness(1.07);
-      transform: translateY(-1px);
-    }
+    .btn-primary:hover { filter: brightness(1.07); transform: translateY(-1px); }
 
     .btn-secondary {
       display: flex;
@@ -395,13 +326,16 @@
       font-size: 0.9rem;
       font-weight: 600;
       cursor: pointer;
-      text-decoration: none;
       transition: border-color 0.2s ease, color 0.2s ease;
     }
 
-    .btn-secondary:hover {
-      border-color: var(--cyan);
-      color: var(--cyan);
+    .btn-secondary:hover { border-color: var(--cyan); color: var(--cyan); }
+
+    .auto-hint {
+      margin-top: 11px;
+      font-size: 0.79rem;
+      color: var(--muted);
+      text-align: center;
     }
 
     .toast {
@@ -417,16 +351,9 @@
       text-align: center;
     }
 
-    .toast.show {
-      display: block;
-    }
+    .toast.show { display: block; }
 
-    /* Archive List */
-    .archive-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    .archive-list { display: flex; flex-direction: column; gap: 10px; }
 
     .archive-item {
       display: flex;
@@ -442,10 +369,7 @@
       transition: border-color 0.2s ease, background 0.2s ease;
     }
 
-    a.archive-item:hover {
-      border-color: var(--cyan);
-      background: var(--card-hover);
-    }
+    a.archive-item:hover { border-color: var(--cyan); background: var(--card-hover); }
 
     .archive-num {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -454,12 +378,7 @@
       margin-bottom: 2px;
     }
 
-    .archive-title {
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: var(--heading);
-      line-height: 1.3;
-    }
+    .archive-title { font-size: 0.92rem; font-weight: 700; color: var(--heading); line-height: 1.3; }
 
     .archive-cta {
       flex-shrink: 0;
@@ -479,7 +398,6 @@
       border-color: rgba(245, 158, 11, 0.28);
     }
 
-    /* Subtle Legal Footer */
     footer {
       margin-top: 26px;
       padding-top: 18px;
@@ -497,26 +415,13 @@
       margin-bottom: 8px;
     }
 
-    .legal-links a {
-      color: var(--muted);
-      text-decoration: none;
-      transition: color 0.15s ease;
-    }
-
-    .legal-links a:hover {
-      color: var(--cyan);
-      text-decoration: underline;
-    }
-
-    .ai-note {
-      font-size: 0.76rem;
-      color: rgba(148, 163, 184, 0.75);
-    }
+    .legal-links a { color: var(--muted); text-decoration: none; }
+    .legal-links a:hover { color: var(--cyan); text-decoration: underline; }
+    .ai-note { font-size: 0.76rem; color: rgba(148, 163, 184, 0.75); }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <!-- HERO -->
     <header class="hero">
       <div class="top-bar">
         <div class="brand-pill">CYBER.ARCHIV // COMMUNITY</div>
@@ -525,16 +430,15 @@
       <h1>Welchen Fall sollen wir <span>als Nächstes</span> öffnen?</h1>
       <p class="lead">
         Echte Hacks, legendäre Bugs und die wildesten Storys aus der Informatik.
-        Wähle unten deinen Favoriten oder reiche direkt einen eigenen Fall-Vorschlag für <strong>@cyber.archiv</strong> ein.
+        Wähle unten deinen Favoriten oder reiche deinen eigenen Fall ein — unsere Automatisierung wertet eure Vorschläge täglich vor 15:00 Uhr aus.
       </p>
     </header>
 
-    <!-- STEP 1: COMMUNITY CANDIDATES -->
     <section class="panel" aria-labelledby="voting-heading">
       <div class="sec-head">
         <h2 id="voting-heading"><span class="step-badge">01</span> Favoriten im Archiv wählen</h2>
       </div>
-      <p class="hint">Tippe einen Fall an — oder trage darunter komplett frei deinen eigenen Wunsch-Fall ein.</p>
+      <p class="hint">Tippe einen offenen Fall an — oder schreibe darunter komplett frei deinen eigenen Wunsch-Fall.</p>
 
       <div class="candidates" id="candidateList">
         <button type="button" class="case-btn active"
@@ -545,60 +449,59 @@
             <span class="cat-tag cat-hack">HACK</span>
             <span class="year-tag">2010</span>
           </div>
-          <div class="case-title">PlayStation 3 · Der Schulmathe-Hack</div>
+          <div class="case-title">Wie Schulmathe die unknackbare PlayStation 3 brach</div>
           <div class="case-desc">Wie eine einzige fehlende Zufallszahl Sonys unknackbare Konsole öffnete.</div>
           <span class="check-pill">✓ AUSGEWÄHLT</span>
         </button>
 
         <button type="button" class="case-btn"
-          data-title="Kennzeichen NULL (2019)"
+          data-title="125 Millionen $ Marssonde scheitert an Zoll &amp; Metern (1999)"
+          data-cat="MILLIONEN-BUG"
+          data-why="125 Mio. $ verloren wegen Zoll statt Metern.">
+          <div class="case-meta">
+            <span class="cat-tag cat-bug">MILLIONEN-BUG</span>
+            <span class="year-tag">1999</span>
+          </div>
+          <div class="case-title">125 Millionen $ Marssonde scheitert an Zoll &amp; Metern</div>
+          <div class="case-desc">Ein einziger Einheitenfehler ließ eine NASA-Sonde am Mars verglühen.</div>
+          <span class="check-pill">✓ AUSGEWÄHLT</span>
+        </button>
+
+        <button type="button" class="case-btn"
+          data-title="Kennzeichen NULL Strafzettel (2019)"
           data-cat="KURIOS"
           data-why="12.000 $ Strafzettel wegen eines Datenbank-Worts auf dem Nummernschild.">
           <div class="case-meta">
             <span class="cat-tag cat-kurios">KURIOS</span>
             <span class="year-tag">2019</span>
           </div>
-          <div class="case-title">Das Nummernschild „NULL“</div>
-          <div class="case-desc">Warum ein lustiges Wunschkennzeichen tausende fremde Strafzettel anzog.</div>
+          <div class="case-title">Warum das Kennzeichen „NULL“ 12.000 $ Strafzettel brachte</div>
+          <div class="case-desc">Ein lustiges Wunschkennzeichen legte ein ganzes Behörden-System herein.</div>
           <span class="check-pill">✓ AUSGEWÄHLT</span>
         </button>
 
         <button type="button" class="case-btn"
           data-title="Stuxnet Cyberwaffe (2010)"
           data-cat="CYBERCRIME"
-          data-why="Die erste digitale Waffe, die reale Industrie-Anlagen physisch zerstörte.">
+          data-why="Die erste digitale Waffe, die reale Maschinen physisch zerstörte.">
           <div class="case-meta">
             <span class="cat-tag cat-crime">CYBERCRIME</span>
             <span class="year-tag">2010</span>
           </div>
           <div class="case-title">Stuxnet · Die erste Cyberwaffe</div>
-          <div class="case-desc">Wie ein geheimer USB-Wurm über 1.000 Zentrifugen unbemerkt zerlegte.</div>
-          <span class="check-pill">✓ AUSGEWÄHLT</span>
-        </button>
-
-        <button type="button" class="case-btn"
-          data-title="Ariane 5 Absturz (1996)"
-          data-cat="MILLIONEN-BUG"
-          data-why="370 Millionen $ Rakete explodiert nach 37 Sekunden wegen einer 64-zu-16-Bit-Variable.">
-          <div class="case-meta">
-            <span class="cat-tag cat-bug">MILLIONEN-BUG</span>
-            <span class="year-tag">1996</span>
-          </div>
-          <div class="case-title">Ariane 5 · 370 Mio. $ in 37 Sekunden</div>
-          <div class="case-desc">Ein einziger Zahlenüberlauf ließ Europas modernste Rakete explodieren.</div>
+          <div class="case-desc">Wie ein geheimer USB-Wurm über 1.000 Industrie-Zentrifugen physisch zerstörte.</div>
           <span class="check-pill">✓ AUSGEWÄHLT</span>
         </button>
       </div>
     </section>
 
-    <!-- STEP 2: CUSTOM CASE / SUBMIT -->
     <section class="panel" aria-labelledby="submit-heading">
       <div class="sec-head">
-        <h2 id="submit-heading"><span class="step-badge">02</span> Stimme oder eigenen Fall absenden</h2>
+        <h2 id="submit-heading"><span class="step-badge">02</span> Stimme oder eigenen Fall einreichen</h2>
       </div>
 
       <div class="field">
-        <label for="caseTitle">Fall / Thema (ausgewählt oder eigen eintippen)</label>
+        <label for="caseTitle">Fall / Thema (ausgewählt oder frei eintippen)</label>
         <input id="caseTitle" type="text" value="PlayStation 3 Hack (2010)" placeholder="z. B. WannaCry 2017, Morris-Wurm, Sony Hack ..." />
       </div>
 
@@ -617,34 +520,36 @@
       </div>
 
       <div class="term-preview">
-        <span class="term-label">// VORSCHAU DEINER NACHRICHT</span>
+        <span class="term-label">// VORSCHAU DEINER STIMME</span>
         <span id="previewText"></span>
       </div>
 
       <div class="actions">
-        <button type="button" class="btn-primary" id="btnSendDm">
-          Kopieren &amp; per Instagram-DM senden ↗
+        <button type="button" class="btn-primary" id="btnComment">
+          Stimme kopieren &amp; unter aktuellem Reel kommentieren ↗
         </button>
-        <button type="button" class="btn-secondary" id="btnComment">
-          Text kopieren &amp; unter aktuellem Reel kommentieren ↗
+        <button type="button" class="btn-secondary" id="btnSendDm">
+          Alternativ: Kopieren &amp; per Instagram-DM senden ↗
         </button>
       </div>
+      <p class="auto-hint">
+        Tipp: Kommentare unter dem neuesten Reel werden zu 100 % automatisch vor dem nächsten 15:00-Uhr-Upload ausgewertet.
+      </p>
       <div class="toast" id="toastMsg" role="status" aria-live="polite"></div>
     </section>
 
-    <!-- STEP 3: LIVE ARCHIVE -->
     <section class="panel" aria-labelledby="archive-heading">
       <div class="sec-head">
         <h2 id="archive-heading"><span class="step-badge">03</span> Bereits geöffnete Akten</h2>
       </div>
-      <div class="archive-list">
-        <a class="archive-item" href="https://www.instagram.com/reel/DhaUNqyAuEv/" target="_blank" rel="noopener noreferrer">
+      <div class="archive-list" id="archiveList">
+        <div class="archive-item">
           <div>
-            <div class="archive-num">AKTE #01 · CYBERCRIME · 2016</div>
-            <div class="archive-title">Wie ein Tippfehler einen 1 Milliarde $ Bankraub stoppte</div>
+            <div class="archive-num">AKTE #03 · MILLIONEN-BUG · 2012</div>
+            <div class="archive-title">1 vergessener Server kostete 440 Millionen $ in 45 Min.</div>
           </div>
-          <span class="archive-cta">Ansehen ↗</span>
-        </a>
+          <span class="archive-cta soon">Nächste Akte</span>
+        </div>
 
         <a class="archive-item" href="https://www.instagram.com/reel/DharRkchFms/" target="_blank" rel="noopener noreferrer">
           <div>
@@ -654,17 +559,16 @@
           <span class="archive-cta">Ansehen ↗</span>
         </a>
 
-        <div class="archive-item">
+        <a class="archive-item" href="https://www.instagram.com/reel/DhaUNqyAuEv/" target="_blank" rel="noopener noreferrer">
           <div>
-            <div class="archive-num">AKTE #03 · MILLIONEN-BUG · 2012</div>
-            <div class="archive-title">1 vergessener Server kostete 440 Millionen $ in 45 Min.</div>
+            <div class="archive-num">AKTE #01 · CYBERCRIME · 2016</div>
+            <div class="archive-title">Wie ein Tippfehler einen 1 Milliarde $ Bankraub stoppte</div>
           </div>
-          <span class="archive-cta soon">Ab 15:00 live</span>
-        </div>
+          <span class="archive-cta">Ansehen ↗</span>
+        </a>
       </div>
     </section>
 
-    <!-- SUBTLE, 100% COMPLIANT LEGAL FOOTER -->
     <footer>
       <div class="legal-links">
         <a href="./impressum/#impressum">Impressum</a>
@@ -679,13 +583,24 @@
 
   <script>
     (function () {
-      const candidateButtons = document.querySelectorAll('.case-btn');
+      const candidateList = document.getElementById('candidateList');
+      const archiveList = document.getElementById('archiveList');
       const catButtons = document.querySelectorAll('.pill-btn');
       const titleInput = document.getElementById('caseTitle');
       const noteInput = document.getElementById('caseNote');
       const previewEl = document.getElementById('previewText');
       const toastEl = document.getElementById('toastMsg');
       let activeCat = 'HACK';
+      let latestReelUrl = 'https://www.instagram.com/reel/DharRkchFms/';
+
+      function catClass(cat) {
+        const c = String(cat || '').toUpperCase();
+        if (c === 'HACK') return 'cat-hack';
+        if (c === 'CYBERCRIME') return 'cat-crime';
+        if (c === 'MILLIONEN-BUG') return 'cat-bug';
+        if (c === 'IT-PANNE') return 'cat-panne';
+        return 'cat-kurios';
+      }
 
       function buildMessage() {
         const title = (titleInput.value || '').trim() || 'Neuer Fall-Vorschlag';
@@ -700,22 +615,25 @@
       }
 
       function setCategory(cat) {
-        activeCat = cat;
+        activeCat = String(cat || 'CYBERCRIME').toUpperCase();
         catButtons.forEach(function (b) {
-          b.classList.toggle('active', b.getAttribute('data-cat') === cat);
+          b.classList.toggle('active', b.getAttribute('data-cat') === activeCat);
         });
         renderPreview();
       }
 
-      candidateButtons.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          candidateButtons.forEach(function (b) { b.classList.remove('active'); });
-          btn.classList.add('active');
-          titleInput.value = btn.getAttribute('data-title') || '';
-          noteInput.value = btn.getAttribute('data-why') || '';
-          setCategory(btn.getAttribute('data-cat') || 'CYBERCRIME');
+      function bindCandidateClicks() {
+        const buttons = candidateList.querySelectorAll('.case-btn');
+        buttons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            buttons.forEach(function (b) { b.classList.remove('active'); });
+            btn.classList.add('active');
+            titleInput.value = btn.getAttribute('data-title') || '';
+            noteInput.value = btn.getAttribute('data-why') || '';
+            setCategory(btn.getAttribute('data-cat') || 'CYBERCRIME');
+          });
         });
-      });
+      }
 
       catButtons.forEach(function (btn) {
         btn.addEventListener('click', function () {
@@ -724,7 +642,7 @@
       });
 
       titleInput.addEventListener('input', function () {
-        candidateButtons.forEach(function (b) { b.classList.remove('active'); });
+        candidateList.querySelectorAll('.case-btn').forEach(function (b) { b.classList.remove('active'); });
         renderPreview();
       });
       noteInput.addEventListener('input', renderPreview);
@@ -736,7 +654,7 @@
           toastEl.classList.add('show');
           setTimeout(function () {
             window.open(url, '_blank', 'noopener,noreferrer');
-          }, 350);
+          }, 320);
         };
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(text).then(done).catch(done);
@@ -745,15 +663,92 @@
         }
       }
 
-      document.getElementById('btnSendDm').addEventListener('click', function () {
-        copyAndOpen('https://ig.me/m/cyber.archiv', '✓ Vorschlag kopiert — einfach im Chat einfügen & absenden!');
-      });
-
       document.getElementById('btnComment').addEventListener('click', function () {
-        copyAndOpen('https://www.instagram.com/cyber.archiv/reels/', '✓ Vorschlag kopiert — einfach unter das neueste Reel posten!');
+        copyAndOpen(latestReelUrl, '✓ Stimme kopiert — einfach als Kommentar unter das Reel posten!');
       });
 
+      document.getElementById('btnSendDm').addEventListener('click', function () {
+        copyAndOpen('https://ig.me/m/cyber.archiv', '✓ Vorschlag kopiert — einfach im Instagram-Chat einfügen & absenden!');
+      });
+
+      function escapeHtml(s) {
+        return String(s || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function hydrateFromArchive(data) {
+        if (!data || typeof data !== 'object') return;
+
+        // 1. Aktuelle unveroeffentlichte Voting-Kandidaten laden
+        if (Array.isArray(data.candidates) && data.candidates.length > 0) {
+          candidateList.innerHTML = data.candidates.map(function (c, idx) {
+            return (
+              '<button type="button" class="case-btn' + (idx === 0 ? ' active' : '') + '"' +
+              ' data-title="' + escapeHtml(c.submit_title || c.title) + '"' +
+              ' data-cat="' + escapeHtml(c.category || 'CYBERCRIME') + '"' +
+              ' data-why="' + escapeHtml(c.why || '') + '">' +
+              '<div class="case-meta">' +
+              '<span class="cat-tag ' + catClass(c.category) + '">' + escapeHtml(c.category || 'CYBERCRIME') + '</span>' +
+              '<span class="year-tag">' + escapeHtml(c.year || '') + '</span>' +
+              '</div>' +
+              '<div class="case-title">' + escapeHtml(c.title) + '</div>' +
+              '<div class="case-desc">' + escapeHtml(c.desc || '') + '</div>' +
+              '<span class="check-pill">✓ AUSGEWÄHLT</span>' +
+              '</button>'
+            );
+          }).join('');
+          const first = data.candidates[0];
+          titleInput.value = first.submit_title || first.title || '';
+          noteInput.value = first.why || '';
+          setCategory(first.category || 'CYBERCRIME');
+          bindCandidateClicks();
+        }
+
+        // 2. Veroeffentlichtes Fall-Archiv + naechster Teaser laden
+        const itemsHtml = [];
+        if (data.next_teaser && data.next_teaser.title) {
+          const nt = data.next_teaser;
+          const num = String(nt.case_number || '').padStart(2, '0');
+          itemsHtml.push(
+            '<div class="archive-item"><div>' +
+            '<div class="archive-num">AKTE #' + escapeHtml(num) + ' · ' + escapeHtml(nt.category) + ' · ' + escapeHtml(nt.year) + '</div>' +
+            '<div class="archive-title">' + escapeHtml(nt.title) + '</div>' +
+            '</div><span class="archive-cta soon">Nächste Akte</span></div>'
+          );
+        }
+
+        if (Array.isArray(data.published) && data.published.length > 0) {
+          if (data.published[0].permalink) {
+            latestReelUrl = data.published[0].permalink;
+          }
+          data.published.forEach(function (ep) {
+            const num = String(ep.case_number || '').padStart(2, '0');
+            const href = ep.permalink || 'https://www.instagram.com/cyber.archiv/reels/';
+            itemsHtml.push(
+              '<a class="archive-item" href="' + escapeHtml(href) + '" target="_blank" rel="noopener noreferrer"><div>' +
+              '<div class="archive-num">AKTE #' + escapeHtml(num) + ' · ' + escapeHtml(ep.category) + ' · ' + escapeHtml(ep.year) + '</div>' +
+              '<div class="archive-title">' + escapeHtml(ep.title) + '</div>' +
+              '</div><span class="archive-cta">Ansehen ↗</span></a>'
+            );
+          });
+        }
+
+        if (itemsHtml.length > 0) {
+          archiveList.innerHTML = itemsHtml.join('');
+        }
+      }
+
+      bindCandidateClicks();
       renderPreview();
+
+      // Same-Origin statische JSON laden (0 Cookies, 0 Drittanbieter)
+      fetch('./archive.json', { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(hydrateFromArchive)
+        .catch(function () {});
     })();
   </script>
 </body>
