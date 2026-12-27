@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T22:18:22Z",
+  "updated_at": "2026-12-27T14:15:20Z",
   "published": [
+    {
+      "case_number": 3,
+      "slug": "knight-capital-440-millionen-bug",
+      "category": "MILLIONEN-BUG",
+      "year": "2012",
+      "title": "1 vergessener Server kostete 440 Millionen $ in 45 Min.",
+      "permalink": "https://www.instagram.com/reel/DhdHdsdhMT7/"
+    },
     {
       "case_number": 2,
       "slug": "pixar-toy-story-2-rm-rf",
@@ -19,22 +27,13 @@
     }
   ],
   "next_teaser": {
-    "case_number": 3,
-    "slug": "knight-capital-440-millionen-bug",
-    "category": "MILLIONEN-BUG",
-    "year": "2012",
-    "title": "1 vergessener Server kostete 440 Millionen $ in 45 Min."
+    "case_number": 4,
+    "slug": "playstation-3-schulmathe-hack",
+    "category": "HACK",
+    "year": "2010",
+    "title": "Wie Schulmathe die unknackbare PlayStation 3 brach"
   },
   "candidates": [
-    {
-      "slug": "playstation-3-schulmathe-hack",
-      "title": "Wie Schulmathe die unknackbare PlayStation 3 brach",
-      "submit_title": "Wie Schulmathe die unknackbare PlayStation 3 brach (2010)",
-      "category": "HACK",
-      "year": "2010",
-      "desc": "Die PlayStation 3 galt jahrelang als unknackbar — bis eine einfache Gleichung aus der Mittelstufe alles auflöste.",
-      "why": "Schulmathe knackte die PS3"
-    },
     {
       "slug": "nasa-mars-climate-orbiter-einheiten",
       "title": "125 Millionen $ Marssonde scheitert an Zoll & Metern",
@@ -52,6 +51,15 @@
       "year": "2019",
       "desc": "Ein Sicherheitsforscher ließ sich das Wunschkennzeichen NULL prägen — und bekam plötzlich über 12.000 Dollar fremde Strafz…",
       "why": "Kennzeichen NULL = 12.000 $ Strafe"
+    },
+    {
+      "slug": "left-pad-11-zeilen-internet",
+      "title": "Wie 11 Zeilen Code plötzlich das halbe Internet brachen",
+      "submit_title": "Wie 11 Zeilen Code plötzlich das halbe Internet brachen (2016)",
+      "category": "IT-PANNE",
+      "year": "2016",
+      "desc": "2016 löschte ein einziger Programmierer elf Zeilen Code — und legte weltweit tausende Software-Builds lahm.",
+      "why": "11 Zeilen Code brachen tausende Builds"
     },
     {
       "slug": "stuxnet-cyberwaffe-2010",
