@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T10:56:40Z",
+  "updated_at": "2026-12-28T14:17:09Z",
   "published": [
+    {
+      "case_number": 4,
+      "slug": "playstation-3-schulmathe-hack",
+      "category": "HACK",
+      "year": "2010",
+      "title": "Wie Schulmathe die sichere PlayStation 3 knackte",
+      "permalink": "https://www.instagram.com/reel/DhfsfGrNkb2/"
+    },
     {
       "case_number": 3,
       "slug": "knight-capital-440-millionen-bug",
@@ -27,22 +35,13 @@
     }
   ],
   "next_teaser": {
-    "case_number": 4,
-    "slug": "playstation-3-schulmathe-hack",
-    "category": "HACK",
-    "year": "2010",
-    "title": "Wie Schulmathe die sichere PlayStation 3 knackte"
+    "case_number": 5,
+    "slug": "nasa-mars-climate-orbiter-einheiten",
+    "category": "MILLIONEN-BUG",
+    "year": "1999",
+    "title": "125 Millionen $ Marssonde scheitert an Zoll & Metern"
   },
   "candidates": [
-    {
-      "slug": "nasa-mars-climate-orbiter-einheiten",
-      "title": "125 Millionen $ Marssonde scheitert an Zoll & Metern",
-      "submit_title": "125 Millionen $ Marssonde scheitert an Zoll & Metern (1999)",
-      "category": "MILLIONEN-BUG",
-      "year": "1999",
-      "desc": "1999 verlor die NASA eine 125-Millionen-Dollar-Sonde — wegen eines simplen Einheitenfehlers.",
-      "why": "125 Mio. $ verloren durch Einheiten"
-    },
     {
       "slug": "kennzeichen-null-strafzettel",
       "title": "Warum das Kennzeichen „NULL“ 12.000 $ Strafzettel brachte",
@@ -60,6 +59,15 @@
       "year": "2016",
       "desc": "2016 löschte ein Entwickler elf Zeilen Code — und stoppte weltweit tausende Projekte.",
       "why": "11 Zeilen Code brachen tausende Builds"
+    },
+    {
+      "slug": "ariane-5-integer-overflow",
+      "title": "370 Millionen $ Rakete explodiert nach 37 Sekunden",
+      "submit_title": "370 Millionen $ Rakete explodiert nach 37 Sekunden (1996)",
+      "category": "MILLIONEN-BUG",
+      "year": "1996",
+      "desc": "1996 explodierte eine 370-Millionen-Dollar-Rakete nach 37 Sekunden — wegen einer Zahl.",
+      "why": "370 Mio. $ explodiert nach 37 Sek."
     },
     {
       "slug": "stuxnet-cyberwaffe-2010",
