@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:02:38Z",
+  "updated_at": "2026-12-29T17:04:56Z",
   "published": [
     {
       "case_number": 5,
@@ -78,13 +78,13 @@
       "why": "Kosmische Strahlung kippte eine Wahl"
     },
     {
-      "slug": "stuxnet-cyberwaffe-2010",
-      "title": "Stuxnet · Die erste Cyberwaffe",
-      "submit_title": "Stuxnet Cyberwaffe (2010)",
+      "slug": "uber-hack-mfa-fatigue-2022",
+      "title": "Uber geknackt durch Push-Nachrichten",
+      "submit_title": "Uber geknackt durch Push-Nachrichten (2022)",
       "category": "CYBERCRIME",
-      "year": "2010",
-      "desc": "Wie ein geheimer USB-Wurm über 1.000 Industrie-Zentrifugen physisch zerstörte.",
-      "why": "Die erste digitale Waffe, die reale Maschinen physisch zerstörte."
+      "year": "2022",
+      "desc": "2022 knackte ein Hacker Uber ohne Software-Bug — nur durch pures Generve.",
+      "why": "Uber geknackt durch pures Generve"
     }
   ]
 }
