@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-28T14:17:09Z",
+  "updated_at": "2026-12-29T14:13:31Z",
   "published": [
+    {
+      "case_number": 5,
+      "slug": "nasa-mars-climate-orbiter-einheiten",
+      "category": "MILLIONEN-BUG",
+      "year": "1999",
+      "title": "125 Mio. $ Marssonde: Pfund statt Newton",
+      "permalink": "https://www.instagram.com/reel/DhiQ3qxte5g/"
+    },
     {
       "case_number": 4,
       "slug": "playstation-3-schulmathe-hack",
@@ -35,39 +43,39 @@
     }
   ],
   "next_teaser": {
-    "case_number": 5,
-    "slug": "nasa-mars-climate-orbiter-einheiten",
-    "category": "MILLIONEN-BUG",
-    "year": "1999",
-    "title": "125 Millionen $ Marssonde scheitert an Zoll & Metern"
+    "case_number": 6,
+    "slug": "kennzeichen-null-strafzettel",
+    "category": "KURIOS",
+    "year": "2019",
+    "title": "Kennzeichen „NULL“: 12.049 $ Strafe"
   },
   "candidates": [
     {
-      "slug": "kennzeichen-null-strafzettel",
-      "title": "Warum das Kennzeichen „NULL“ 12.000 $ Strafzettel brachte",
-      "submit_title": "Warum das Kennzeichen „NULL“ 12.000 $ Strafzettel brachte (2019)",
-      "category": "KURIOS",
-      "year": "2019",
-      "desc": "Ein Hacker wählte das Kennzeichen NULL — und kassierte 12.000 Dollar Strafe.",
-      "why": "Kennzeichen NULL = 12.000 $ Strafe"
-    },
-    {
       "slug": "left-pad-11-zeilen-internet",
-      "title": "Wie 11 Zeilen Code plötzlich tausende Builds brachen",
-      "submit_title": "Wie 11 Zeilen Code plötzlich tausende Builds brachen (2016)",
+      "title": "11 Zeilen Code stoppten tausende Builds",
+      "submit_title": "11 Zeilen Code stoppten tausende Builds (2016)",
       "category": "IT-PANNE",
       "year": "2016",
-      "desc": "2016 löschte ein Entwickler elf Zeilen Code — und stoppte weltweit tausende Projekte.",
-      "why": "11 Zeilen Code brachen tausende Builds"
+      "desc": "2016 stoppte ein Entwickler mit elf Zeilen Code tausende Projekte weltweit.",
+      "why": "11 Zeilen Code stoppten tausende Builds"
     },
     {
       "slug": "ariane-5-integer-overflow",
-      "title": "370 Millionen $ Rakete explodiert nach 37 Sekunden",
-      "submit_title": "370 Millionen $ Rakete explodiert nach 37 Sekunden (1996)",
+      "title": "370 Mio. $ Rakete explodiert nach 37 Sek.",
+      "submit_title": "370 Mio. $ Rakete explodiert nach 37 Sek. (1996)",
       "category": "MILLIONEN-BUG",
       "year": "1996",
       "desc": "1996 explodierte eine 370-Millionen-Dollar-Rakete nach 37 Sekunden — wegen einer Zahl.",
-      "why": "370 Mio. $ explodiert nach 37 Sek."
+      "why": "370-Mio.-Rakete explodiert nach 37 Sek."
+    },
+    {
+      "slug": "belgien-wahl-kosmischer-strahl",
+      "title": "Strahl aus dem All kippte Wahl",
+      "submit_title": "Strahl aus dem All kippte Wahl (2003)",
+      "category": "KURIOS",
+      "year": "2003",
+      "desc": "2003 bekam eine Politikerin 4.096 Stimmen extra — vermutlich aus dem Weltall.",
+      "why": "Kosmische Strahlung kippte eine Wahl"
     },
     {
       "slug": "stuxnet-cyberwaffe-2010",
