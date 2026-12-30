@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-29T17:04:56Z",
+  "updated_at": "2026-12-30T14:20:28Z",
   "published": [
+    {
+      "case_number": 6,
+      "slug": "kennzeichen-null-strafzettel",
+      "category": "KURIOS",
+      "year": "2019",
+      "title": "Kennzeichen „NULL“: 12.049 $ Strafe",
+      "permalink": "https://www.instagram.com/reel/Dhk2esSCdM-/"
+    },
     {
       "case_number": 5,
       "slug": "nasa-mars-climate-orbiter-einheiten",
@@ -43,22 +51,13 @@
     }
   ],
   "next_teaser": {
-    "case_number": 6,
-    "slug": "kennzeichen-null-strafzettel",
-    "category": "KURIOS",
-    "year": "2019",
-    "title": "Kennzeichen „NULL“: 12.049 $ Strafe"
+    "case_number": 7,
+    "slug": "left-pad-11-zeilen-internet",
+    "category": "IT-PANNE",
+    "year": "2016",
+    "title": "11 Zeilen Code stoppten tausende Builds"
   },
   "candidates": [
-    {
-      "slug": "left-pad-11-zeilen-internet",
-      "title": "11 Zeilen Code stoppten tausende Builds",
-      "submit_title": "11 Zeilen Code stoppten tausende Builds (2016)",
-      "category": "IT-PANNE",
-      "year": "2016",
-      "desc": "2016 stoppte ein Entwickler mit elf Zeilen Code tausende Projekte weltweit.",
-      "why": "11 Zeilen Code stoppten tausende Builds"
-    },
     {
       "slug": "ariane-5-integer-overflow",
       "title": "370 Mio. $ Rakete explodiert nach 37 Sek.",
@@ -85,6 +84,15 @@
       "year": "2022",
       "desc": "2022 knackte ein Hacker Uber ohne Software-Bug — nur durch pures Generve.",
       "why": "Uber geknackt durch pures Generve"
+    },
+    {
+      "slug": "stuxnet-cyberwaffe-2010",
+      "title": "Stuxnet · Die erste Cyberwaffe",
+      "submit_title": "Stuxnet Cyberwaffe (2010)",
+      "category": "CYBERCRIME",
+      "year": "2010",
+      "desc": "Wie ein geheimer USB-Wurm über 1.000 Industrie-Zentrifugen physisch zerstörte.",
+      "why": "Die erste digitale Waffe, die reale Maschinen physisch zerstörte."
     }
   ]
 }
