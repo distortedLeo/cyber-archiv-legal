@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-30T15:50:49Z",
+  "updated_at": "2026-12-31T14:21:01Z",
   "published": [
+    {
+      "case_number": 7,
+      "slug": "uber-hack-mfa-fatigue-2022",
+      "category": "CYBERCRIME",
+      "year": "2022",
+      "title": "Uber gehackt: 1 Klick im Halbschlaf",
+      "permalink": "https://www.instagram.com/reel/DhnbT7dROwg/"
+    },
     {
       "case_number": 6,
       "slug": "kennzeichen-null-strafzettel",
@@ -51,22 +59,13 @@
     }
   ],
   "next_teaser": {
-    "case_number": 7,
-    "slug": "uber-hack-mfa-fatigue-2022",
+    "case_number": 8,
+    "slug": "wannacry-ransomware-2017",
     "category": "CYBERCRIME",
-    "year": "2022",
-    "title": "Uber gehackt: 1 Klick im Halbschlaf"
+    "year": "2017",
+    "title": "10,69 $ stoppten globalen Cyberangriff"
   },
   "candidates": [
-    {
-      "slug": "wannacry-ransomware-2017",
-      "title": "10,69 $ stoppten globalen Cyberangriff",
-      "submit_title": "10,69 $ stoppten globalen Cyberangriff (2017)",
-      "category": "CYBERCRIME",
-      "year": "2017",
-      "desc": "Plötzlich werden weltweit tausende Bildschirme rot — Kliniken schicken Krankenwagen weg.",
-      "why": "Kliniken stehen still — ein 22-Jähriger rettet die Welt"
-    },
     {
       "slug": "crowdstrike-welt-blackout-2024",
       "title": "1 Update legt 8,5 Mio. PCs weltweit lahm",
@@ -93,6 +92,15 @@
       "year": "2003",
       "desc": "Eine Kandidatin bekommt plötzlich mehr Stimmen als auf ihrer Liste überhaupt möglich.",
       "why": "Mehr Stimmen als auf ihrer Liste möglich"
+    },
+    {
+      "slug": "stuxnet-cyberwaffe-2010",
+      "title": "1 USB-Stick zerstört 1.000 Maschinen",
+      "submit_title": "1 USB-Stick zerstört 1.000 Maschinen (2010)",
+      "category": "CYBERCRIME",
+      "year": "2010",
+      "desc": "Alle Kontrollmonitore leuchten grün — während hinter der Wand Maschinen explodieren.",
+      "why": "Alle Monitore waren grün — während Maschinen explodierten"
     }
   ]
 }
