@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-31T14:21:01Z",
+  "updated_at": "2027-01-01T14:25:01Z",
   "published": [
+    {
+      "case_number": 8,
+      "slug": "wannacry-ransomware-2017",
+      "category": "CYBERCRIME",
+      "year": "2017",
+      "title": "10,69 $ stoppten globalen Cyberangriff",
+      "permalink": "https://www.instagram.com/reel/DhqAlQFicaQ/"
+    },
     {
       "case_number": 7,
       "slug": "uber-hack-mfa-fatigue-2022",
@@ -59,22 +67,13 @@
     }
   ],
   "next_teaser": {
-    "case_number": 8,
-    "slug": "wannacry-ransomware-2017",
-    "category": "CYBERCRIME",
-    "year": "2017",
-    "title": "10,69 $ stoppten globalen Cyberangriff"
+    "case_number": 9,
+    "slug": "crowdstrike-welt-blackout-2024",
+    "category": "IT-PANNE",
+    "year": "2024",
+    "title": "1 Update legt 8,5 Mio. PCs weltweit lahm"
   },
   "candidates": [
-    {
-      "slug": "crowdstrike-welt-blackout-2024",
-      "title": "1 Update legt 8,5 Mio. PCs weltweit lahm",
-      "submit_title": "1 Update legt 8,5 Mio. PCs weltweit lahm (2024)",
-      "category": "IT-PANNE",
-      "year": "2024",
-      "desc": "Tausende Flugzeuge bleiben stehen — Mitarbeiter schreiben Bordkarten per Hand.",
-      "why": "Am Flughafen werden Bordkarten per Hand geschrieben"
-    },
     {
       "slug": "hongkong-25-mio-deepfake-call-2024",
       "title": "25 Mio. $ weg: Alle im Call waren KI",
@@ -101,6 +100,15 @@
       "year": "2010",
       "desc": "Alle Kontrollmonitore leuchten grün — während hinter der Wand Maschinen explodieren.",
       "why": "Alle Monitore waren grün — während Maschinen explodierten"
+    },
+    {
+      "slug": "left-pad-11-zeilen-internet",
+      "title": "11 Zeilen Code stoppten tausende Builds",
+      "submit_title": "11 Zeilen Code stoppten tausende Builds (2016)",
+      "category": "IT-PANNE",
+      "year": "2016",
+      "desc": "Rote Fehler weltweit: Tausende Apps bauen nicht mehr.",
+      "why": "Ein wütender Entwickler drückt Löschen — das Web streikt"
     }
   ]
 }
