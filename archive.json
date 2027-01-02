@@ -1,6 +1,14 @@
 {
-  "updated_at": "2027-01-01T14:25:01Z",
+  "updated_at": "2027-01-02T14:30:28Z",
   "published": [
+    {
+      "case_number": 9,
+      "slug": "crowdstrike-welt-blackout-2024",
+      "category": "IT-PANNE",
+      "year": "2024",
+      "title": "1 Update legt 8,5 Mio. PCs weltweit lahm",
+      "permalink": "https://www.instagram.com/reel/DhsmCAovRby/"
+    },
     {
       "case_number": 8,
       "slug": "wannacry-ransomware-2017",
@@ -67,22 +75,13 @@
     }
   ],
   "next_teaser": {
-    "case_number": 9,
-    "slug": "crowdstrike-welt-blackout-2024",
-    "category": "IT-PANNE",
+    "case_number": 10,
+    "slug": "hongkong-25-mio-deepfake-call-2024",
+    "category": "CYBERCRIME",
     "year": "2024",
-    "title": "1 Update legt 8,5 Mio. PCs weltweit lahm"
+    "title": "25 Mio. $ weg: Alle im Call waren KI"
   },
   "candidates": [
-    {
-      "slug": "hongkong-25-mio-deepfake-call-2024",
-      "title": "25 Mio. $ weg: Alle im Call waren KI",
-      "submit_title": "25 Mio. $ weg: Alle im Call waren KI (2024)",
-      "category": "CYBERCRIME",
-      "year": "2024",
-      "desc": "Er sitzt im Videocall mit seinen Chefs — doch keiner ist echt.",
-      "why": "Videocall mit den Chefs — keiner war echt"
-    },
     {
       "slug": "belgien-wahl-kosmischer-strahl",
       "title": "Strahl aus dem All kippt echte Wahl",
@@ -108,7 +107,16 @@
       "category": "IT-PANNE",
       "year": "2016",
       "desc": "Rote Fehler weltweit: Tausende Apps bauen nicht mehr.",
-      "why": "Ein wütender Entwickler drückt Löschen — das Web streikt"
+      "why": "Tausende Tech-Builds stürzen weltweit gleichzeitig ab"
+    },
+    {
+      "slug": "ariane-5-integer-overflow",
+      "title": "370 Mio. $ Rakete explodiert nach 37 Sek.",
+      "submit_title": "370 Mio. $ Rakete explodiert nach 37 Sek. (1996)",
+      "category": "MILLIONEN-BUG",
+      "year": "1996",
+      "desc": "37 Sekunden nach dem Start reißt Europas modernste Rakete plötzlich herum.",
+      "why": "Nach 37 Sekunden reißt die Rakete plötzlich herum"
     }
   ]
 }
